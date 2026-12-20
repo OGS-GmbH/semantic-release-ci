@@ -32,7 +32,7 @@
 		"@ogs/linter": "^4.0.4",
 		"cross-env": "^7.0.3",
 		"cross-spawn": "^7.0.6",
-		"esbuild": "^0.24.0",
+		"esbuild": "^0.28.0",
 		"esbuild-plugin-file-path-extensions": "^2.1.4",
 		"esbuild-plugin-package-json": "^2.0.0",
 		"fast-glob": "^3.3.2",
