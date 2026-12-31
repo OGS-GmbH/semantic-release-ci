@@ -24,7 +24,7 @@
 		"semantic-release": "^24.1.1",
 		"@semantic-release/commit-analyzer": "^13.0.0",
 		"@semantic-release/release-notes-generator": "^14.0.1",
-		"@semantic-release/changelog": "^6.0.3",
+		"@semantic-release/changelog": "^8.0.0",
 		"@semantic-release/npm": "^12.0.1",
 		"@semantic-release/gitlab": "^13.2.1"
 	},
